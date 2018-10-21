@@ -1,5 +1,12 @@
 ToDo: write manual
 ## Dev Setup
+#### Dev environment
+* Git  version >= 2.19.1
+* Node version >= 8.12.0
+* npm  version >= 6.04.1
+* And a text editor of choice
+
+
 #### For first time setup perform:
 ```
 git clone git@github.com:Brogramminggods/TicTacToe.git
