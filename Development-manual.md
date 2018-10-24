@@ -17,7 +17,7 @@ cd TicTacToe
 
 npm install
 ```
-### When running the web app:
+#### When running the web app:
 ```
 npm run build
 
