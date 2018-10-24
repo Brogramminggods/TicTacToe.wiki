@@ -1,4 +1,4 @@
-ToDo: write manual
+Welcome to the TicTacToe team! We're glad to have you on board. First things first, make sure you have the following development tools up to date:
 ## Dev Setup
 #### Dev environment
 * Git  version >= 2.19.1
