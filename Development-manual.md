@@ -23,7 +23,7 @@ npm run build
 
 npm run devserver
 ```
-Making changes to the code while running devserver will be immediately be visible on the local port. Try it!
+Making changes to the code while running devserver will be immediately visible on the local port. Try it!
 
 ## Git branching 
 #### Creating a new branch:
