@@ -17,6 +17,12 @@ cd TicTacToe
 
 npm install
 ```
+### When running the web app:
+```
+npm run build
+
+npm run devserver
+```
 
 ## Git branching 
 #### Creating a new branch:
