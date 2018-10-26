@@ -3,4 +3,4 @@ We decided that we would implement the game using a 2D-array and we wouldn't cre
 We decided not to have fixed meetings but we had "scrum" meeetings every other day and worked on the project together after school.
 We had a markdown TODO list in the README file in GitHub. We had further information on the TODO list in a Google Sheets file even though we had the markdown list in Github. We also had a Google Docs file where we would put ideas relative to the project.
 We used pair programming quite a lot in the proccess.
-We also established some ground rules, e.g. when someone has headphones on they are "in the zone" and should not be interrupted.
+We also established some ground rules, e.g. when someone has headphones on they are "in the zone" and should not be interrupted, we should only send them a message and they would open it when they could.
