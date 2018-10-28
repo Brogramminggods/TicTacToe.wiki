@@ -14,10 +14,10 @@ Underlying aspect of the teamwork was the **version control system**. Immediatel
 _The build script has deploy/install target that deploys the executable outside of the working
 directory (console app) or on external server.**????**_
 
-The **Automated Continuous Integration Server** is _Circle CI_.**????**
+The **Automated Continuous Integration Server** is _Circle CI_ and the **Continuous Delivery** server has _Heroku_.
 
 _Continous Delivery???_
 
 # Requirement list
 The requirement list is a list of features that will, or might, be implemented. Functional requirements detail necessary technical aspects while the non-functional requirements out constraints on system performance.
-
+## Functional requirements
