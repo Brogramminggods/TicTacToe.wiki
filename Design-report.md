@@ -16,5 +16,15 @@ The **Automated Continuous Integration Server** is _Circle CI_ and the **Continu
 # Requirement list
 The requirement list is a list of features that will, or might, be implemented. Functional requirements detail necessary technical aspects while the non-functional requirements out constraints on system performance.
 ## Functional requirements
-1. A game begins when site is loaded
-2. 
+1. A game begins when site is loaded.
+2. Player turns alternate.
+3. User X presses slot, X appears in the slot.
+4. User O presses slot, O appears in the slot.
+5. "Player turn" displays which player's turn it is, i.e. "Player X, it's your turn!"
+6. Board clears when a player wins.
+7. Board clears when there's a draw.
+8. A draw yields no points for players.
+9. A win for X yields a point for player X.
+10. A win for O yields a point for player O.
+11. Score board increments for every point earned, i.e. "X has 3 points!"
+## Non-functional requirements
