@@ -7,5 +7,6 @@ We had a Markdown TODO list in the **README** file in GitHub. We had further inf
 ## 1.1 About the system
 TicTacToe is a two person game of wits. The octothorp board makes available nine slots for each player. Alternating turns, the players attempt to put their mark on slots, either across, down or sidewise. The player first to create the pattern wins. Draws are common.
 ### Practices
-The technical infrastructure of the project are integrated elements of best programming practices and agile tools. **Test driven development** was integral to the code weaving. All code written was immediately followed by thorough tests. As the code base grew, so did the number of tests. All new code was expected to pass its test and not to fuck up any old tests. A factor of the best practices was to loosely-couple the code and follow good object-oriented design practices.
+The technical infrastructure of the project are integrated elements of best programming practices and agile tools. **Test driven development** was integral to the code weaving. All code written was immediately followed by thorough tests. As the code base grew, so did the number of tests. All new code was expected to pass its test and not to fuck up any old tests. A factor of the best practices was to **loosely-couple** the code and follow good **object-oriented design practices**.
 ### Tech
+Underlying aspect of the teamwork was the version control system. Immediately, the team set up a repository on _GitHub_. The automatic build script used _Webpack_ and was declared in the _JSON_ package.
