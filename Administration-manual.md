@@ -1,1 +1,3 @@
-ToDo: write admin manual
+The **version control system** was a repository on GitHub. The **automatic build script** used _Webpack_ and was declared in the JSON package. _Jest_ was used to create a build script to **run all unit tests**. The team was most excited to create a web app so there is no executable artefact.
+
+The **Automated Continuous Integration Server** is _Circle CI_ and the **Continuous Delivery Server** has _Heroku_.
