@@ -36,5 +36,3 @@ The requirement list is a list of features that will, or might, be implemented. 
 6. No pop-ups.
 7. Response time is maximum 500ms.
 8. Accessible for color blind people.
-# 3 Use cases
-Use cases are an ideal method to communicate the flow through which a user accomplishes a specific goal. The tool is meant to enlist certain system requirements and to expose problems that might occur.
