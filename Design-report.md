@@ -16,3 +16,5 @@ The **Automated Continuous Integration Server** is _Circle CI_ and the **Continu
 # Requirement list
 The requirement list is a list of features that will, or might, be implemented. Functional requirements detail necessary technical aspects while the non-functional requirements out constraints on system performance.
 ## Functional requirements
+1. A game begins when site is loaded
+2. 
