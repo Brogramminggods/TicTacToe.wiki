@@ -11,9 +11,6 @@ The technical infrastructure of the project are integrated elements of best prog
 ### Tech
 Underlying aspect of the teamwork was the **version control system**. Immediately, the team set up a repository on _GitHub_. The **automatic build script** used _Webpack_ and was declared in the _JSON_ package. _Jest_ was used to create a build script to **run all unit tests**. The team was most excited to create a **web app** so there is no **executable artefact**. 
 
-_The build script has deploy/install target that deploys the executable outside of the working
-directory (console app) or on external server.**????**_
-
 The **Automated Continuous Integration Server** is _Circle CI_ and the **Continuous Delivery** server has _Heroku_.
 
 # Requirement list
