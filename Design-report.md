@@ -13,9 +13,9 @@ Underlying aspect of the teamwork was the **version control system**. Immediatel
 
 The **Automated Continuous Integration Server** is _Circle CI_ and the **Continuous Delivery** server has _Heroku_.
 
-# Requirement list
+# 2 Requirement list
 The requirement list is a list of features that will, or might, be implemented. Functional requirements detail necessary technical aspects while the non-functional requirements out constraints on system performance.
-## Functional requirements
+## 2.1 Functional requirements
 1. A game begins when site is loaded.
 2. Player turns alternate.
 3. User X presses slot, X appears in the slot.
@@ -27,7 +27,7 @@ The requirement list is a list of features that will, or might, be implemented. 
 9. A win for X yields a point for player X.
 10. A win for O yields a point for player O.
 11. Score board increments for every point earned, i.e. "X has 3 points!"
-## Non-functional requirements
+## 2.2 Non-functional requirements
 1. Works on all browsers.
 2. Works on mobile.
 3. The project follows Shneiderman's 8 Golden Rules
@@ -36,3 +36,5 @@ The requirement list is a list of features that will, or might, be implemented. 
 6. No pop-ups.
 7. Response time is maximum 500ms.
 8. Accessible for color blind people.
+# 3 Use cases
+Use cases are an ideal method to communicate the flow through which a user accomplishes a specific goal. The tool is meant to enlist certain system requirements and to expose problems that might occur.
