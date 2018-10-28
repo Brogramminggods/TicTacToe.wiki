@@ -18,3 +18,6 @@ The **Automated Continuous Integration Server** is _Circle CI_.**????**
 
 _Continous Delivery???_
 
+# Requirement list
+The requirement list is a list of features that will, or might, be implemented. Functional requirements detail necessary technical aspects while the non-functional requirements out constraints on system performance.
+
