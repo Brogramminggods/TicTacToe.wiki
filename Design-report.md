@@ -28,3 +28,11 @@ The requirement list is a list of features that will, or might, be implemented. 
 10. A win for O yields a point for player O.
 11. Score board increments for every point earned, i.e. "X has 3 points!"
 ## Non-functional requirements
+1. Works on all browsers.
+2. Works on mobile.
+3. The project follows Shneiderman's 8 Golden Rules
+4. Clear and simple UI and UX.
+5. The design is responsive.
+6. No pop-ups.
+7. Response time is maximum 500ms.
+8. Accessible for color blind people.
